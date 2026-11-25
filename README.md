@@ -6,23 +6,23 @@
 </div>
 
 
-Curso gratuito ARCKHÉ AI no estilo OSWork v6.2: 18 aulas, 6 mÃ³dulos, trÃªs pilares, pesquisa de dez referÃªncias, 33 aberturas originais, planejador de sete dias e uma publicaÃ§Ã£o real feita pelo aluno. Estimativa: 10â€“14 horas, alÃ©m da semana de acompanhamento.
+Curso gratuito ARCKHê AI no estilo OSWork v6.2: 18 aulas, 6 mêÂ³dulos, trêÂªs pilares, pesquisa de dez referêÂªncias, 33 aberturas originais, planejador de sete dias e uma publicaêÂ§êÂ£o real feita pelo aluno. Estimativa: 10ê¢â¬â14 horas, alêÂ©m da semana de acompanhamento.
 
-Sistema Viral Ã© o nome da proposta, nÃ£o garantia de viralizaÃ§Ã£o. Bia e Nelson e o perfil Reuso de Bolso sÃ£o fictÃ­cios. Dados de exemplo sÃ£o identificados. Nenhum perfil social foi criado ou operado na produÃ§Ã£o deste material. O curso fornece leitura e exercÃ­cios, nÃ£o videoaulas gravadas nem mÃ©tricas reais de campanha.
+Sistema Viral êÂ© o nome da proposta, nêÂ£o garantia de viralizaêÂ§êÂ£o. Bia e Nelson e o perfil Reuso de Bolso sêÂ£o fictêÂ­cios. Dados de exemplo sêÂ£o identificados. Nenhum perfil social foi criado ou operado na produêÂ§êÂ£o deste material. O curso fornece leitura e exercêÂ­cios, nêÂ£o videoaulas gravadas nem mêÂ©tricas reais de campanha.
 
-IlustraÃ§Ãµes criadas no recurso nativo de imagens do Codex, solicitado pelo usuÃ¡rio. A ferramenta nÃ£o oferece seletor ou confirmaÃ§Ã£o de versÃ£o 2.5. Nenhum gerador externo foi substituÃ­do.
+IlustraêÂ§êÂµes criadas no recurso nativo de imagens do Codex, solicitado pelo usuêÂ¡rio. A ferramenta nêÂ£o oferece seletor ou confirmaêÂ§êÂ£o de versêÂ£o 2.5. Nenhum gerador externo foi substituêÂ­do.
 
-Planejador local no navegador, exportaÃ§Ã£o e importaÃ§Ã£o de JSON. NÃ£o envia nem agenda publicaÃ§Ãµes externas. Progresso de aula nÃ£o comprova execuÃ§Ã£o da atividade.
+Planejador local no navegador, exportaêÂ§êÂ£o e importaêÂ§êÂ£o de JSON. NêÂ£o envia nem agenda publicaêÂ§êÂµes externas. Progresso de aula nêÂ£o comprova execuêÂ§êÂ£o da atividade.
 
-ReconstruÃ§Ã£o: python3 montar-apoio.py; python3 montar.py.
+ReconstruêÂ§êÂ£o: python3 montar-apoio.py; python3 montar.py.
 
-## English / EspaÃ±ol
+## English / EspaêÂ±ol
 
-[English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
+[English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
 
-Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraÃ§Ãµes originais compartilhadas; progresso e anotaÃ§Ãµes separados por idioma.
+Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraêÂ§êÂµes originais compartilhadas; progresso e anotaêÂ§êÂµes separados por idioma.
 
-ApÃ³s montar o portuguÃªs, reaplique os catÃ¡logos salvos:
+ApêÂ³s montar o portuguêÂªs, reaplique os catêÂ¡logos salvos:
 
 ```sh
 python3 scripts/i18n_local.py build .
@@ -30,17 +30,17 @@ python3 scripts/verify_i18n.py .
 node scripts/check_i18n_browser.cjs . /tmp/curso-i18n-checks
 ```
 
-Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nÃ£o chama modelos nem redes. MudanÃ§as na fonte PT exigem revisar os catÃ¡logos `i18n/`. O motor oficial `assets/curso.js` Ã© preservado; a proteÃ§Ã£o de importaÃ§Ã£o Ã© gerada em `assets/curso-i18n.js` e nas ediÃ§Ãµes traduzidas.
+Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nêÂ£o chama modelos nem redes. MudanêÂ§as na fonte PT exigem revisar os catêÂ¡logos `i18n/`. O motor oficial `assets/curso.js` êÂ© preservado; a proteêÂ§êÂ£o de importaêÂ§êÂ£o êÂ© gerada em `assets/curso-i18n.js` e nas ediêÂ§êÂµes traduzidas.
 
-EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o simuladas, nÃ£o testes com alunos reais.
+EvidêÂªncias em `context/validacao-i18n.md`. RevisêÂµes por agentes sêÂ£o simuladas, nêÂ£o testes com alunos reais.
 
-<!-- ARCKHÉ-backlink:v1 -->
-## Mais no ARCKHÉ AI
+<!-- ARCKHê-backlink:v1 -->
+## Mais no ARCKHê AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/299-redes-sociais-para-criadores-ia-v6-2-o-sistema-viral/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/299-redes-sociais-para-criadores-ia-v6-2-o-sistema-viral/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHê AI/cursos/)
+<!-- /ARCKHê-backlink:v1 -->
 
 ---
 

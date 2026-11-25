@@ -8,8 +8,8 @@
   {
     "numero": 2,
     "grupo": "Resultado primeiro",
-    "abertura": "Veja onde guardei este cartão.",
-    "entrega": "Revelar o cartão num envelope compatível."
+    "abertura": "Veja onde guardei este cartêo.",
+    "entrega": "Revelar o cartêo num envelope compatível."
   },
   {
     "numero": 3,
@@ -21,13 +21,13 @@
     "numero": 4,
     "grupo": "Pergunta cotidiana",
     "abertura": "Seus lápis também ficam espalhados?",
-    "entrega": "Responder com uma organização concreta."
+    "entrega": "Responder com uma organizaçêo concreta."
   },
   {
     "numero": 5,
     "grupo": "Pergunta cotidiana",
-    "abertura": "Onde vai o cartão depois de ler a mensagem?",
-    "entrega": "Mostrar uma opção de guarda."
+    "abertura": "Onde vai o cartêo depois de ler a mensagem?",
+    "entrega": "Mostrar uma opçêo de guarda."
   },
   {
     "numero": 6,
@@ -39,7 +39,7 @@
     "numero": 7,
     "grupo": "Detalhe que importa",
     "abertura": "Antes de usar o pote, confira esta borda.",
-    "entrega": "Mostrar a inspeção de integridade, sem alegar segurança de um objeto gerado."
+    "entrega": "Mostrar a inspeçêo de integridade, sem alegar segurança de um objeto gerado."
   },
   {
     "numero": 8,
@@ -55,19 +55,19 @@
   },
   {
     "numero": 10,
-    "grupo": "Comparação honesta",
+    "grupo": "Comparaçêo honesta",
     "abertura": "Duas formas de apresentar o mesmo pote.",
     "entrega": "Mostrar enquadramentos e dizer o que muda."
   },
   {
     "numero": 11,
-    "grupo": "Comparação honesta",
+    "grupo": "Comparaçêo honesta",
     "abertura": "Envelope aberto ou fechado: o que você precisa mostrar?",
-    "entrega": "Comparar função de cada imagem."
+    "entrega": "Comparar funçêo de cada imagem."
   },
   {
     "numero": 12,
-    "grupo": "Comparação honesta",
+    "grupo": "Comparaçêo honesta",
     "abertura": "Mais espaço vazio ou mais objetos nesta foto?",
     "entrega": "Explicar a escolha visual sem prometer alcance."
   },
@@ -75,7 +75,7 @@
     "numero": 13,
     "grupo": "Bastidor",
     "abertura": "Foi assim que escolhi o primeiro plano.",
-    "entrega": "Mostrar a decisão e sua razão."
+    "entrega": "Mostrar a decisêo e sua razêo."
   },
   {
     "numero": 14,
@@ -92,31 +92,31 @@
   {
     "numero": 16,
     "grupo": "Limite útil",
-    "abertura": "Um pote ajuda aqui, mas não resolve tudo.",
-    "entrega": "Mostrar o uso e uma limitação concreta."
+    "abertura": "Um pote ajuda aqui, mas nêo resolve tudo.",
+    "entrega": "Mostrar o uso e uma limitaçêo concreta."
   },
   {
     "numero": 17,
     "grupo": "Limite útil",
-    "abertura": "Este envelope é uma ideia para um cartão pequeno.",
+    "abertura": "Este envelope é uma ideia para um cartêo pequeno.",
     "entrega": "Delimitar o exemplo, sem prometer capacidade universal."
   },
   {
     "numero": 18,
     "grupo": "Limite útil",
     "abertura": "Uma bandeja de papel pede cuidado com o uso.",
-    "entrega": "Explicar limites de material e não inventar teste."
+    "entrega": "Explicar limites de material e nêo inventar teste."
   },
   {
     "numero": 19,
     "grupo": "Passo específico",
     "abertura": "Comece escolhendo quais lápis ficam na mesa.",
-    "entrega": "Mostrar um critério de seleção."
+    "entrega": "Mostrar um critério de seleçêo."
   },
   {
     "numero": 20,
     "grupo": "Passo específico",
-    "abertura": "Separe o cartão antes de planejar o envelope.",
+    "abertura": "Separe o cartêo antes de planejar o envelope.",
     "entrega": "Explicar como o conteúdo orienta o tamanho."
   },
   {
@@ -129,7 +129,7 @@
     "numero": 22,
     "grupo": "Curiosidade respondida",
     "abertura": "O que cabe neste envelope?",
-    "entrega": "Revelar o cartão específico e o limite do exemplo."
+    "entrega": "Revelar o cartêo específico e o limite do exemplo."
   },
   {
     "numero": 23,
@@ -152,30 +152,30 @@
   {
     "numero": 26,
     "grupo": "Uma mudança",
-    "abertura": "Retirei uma frase para a explicação respirar.",
+    "abertura": "Retirei uma frase para a explicaçêo respirar.",
     "entrega": "Apresentar as versões de roteiro."
   },
   {
     "numero": 27,
     "grupo": "Uma mudança",
     "abertura": "Troquei o fundo, mantendo o objeto.",
-    "entrega": "Mostrar a comparação e reconhecer alterações involuntárias."
+    "entrega": "Mostrar a comparaçêo e reconhecer alterações involuntárias."
   },
   {
     "numero": 28,
-    "grupo": "Convite à observação",
+    "grupo": "Convite à observaçêo",
     "abertura": "Olhe onde seus materiais mais se acumulam.",
     "entrega": "Propor observar a própria mesa, sem coletar fotos pessoais."
   },
   {
     "numero": 29,
-    "grupo": "Convite à observação",
+    "grupo": "Convite à observaçêo",
     "abertura": "Repare no que fica escondido dentro do envelope.",
     "entrega": "Mostrar abertura suficiente para compreender o conteúdo."
   },
   {
     "numero": 30,
-    "grupo": "Convite à observação",
+    "grupo": "Convite à observaçêo",
     "abertura": "Veja se consegue ler esta frase no celular.",
     "entrega": "Demonstrar tamanho e tempo de leitura."
   },

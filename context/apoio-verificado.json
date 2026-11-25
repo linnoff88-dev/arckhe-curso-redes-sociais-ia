@@ -1,6 +1,6 @@
 {
-  "planner": "7 dias; persistência, exportação, importação e rejeição sem perda verificadas",
-  "calculo": "2%, 3%, base zero/ausente/inválida e ação ausente conferidas",
+  "planner": "7 dias; persistência, exportaçêo, importaçêo e rejeiçêo sem perda verificadas",
+  "calculo": "2%, 3%, base zero/ausente/inválida e açêo ausente conferidas",
   "aberturas": 33,
   "layouts": [
     {
