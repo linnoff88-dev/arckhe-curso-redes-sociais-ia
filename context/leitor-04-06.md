@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo TESTE-HUMANO.md da skill formato-curso-v6. Personas: Bia, criadora de 33 anos; Nelson, artesêo de 58 anos. Sêo iniciantes em rotina editorial, com geraçêo de imagens e cortes simples como pré-requisitos. Situaçêo simulada: celular, intervalo de 15 minutos, sem programaçêo.
 
-Evidências: AGENTS.md, context/overview.md e current-state.md; HTML integral das três aulas, caderno.html e hooks.html; capturas de 390 px em output/curso-redes-sociais-ia/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. Nêo houve participantes humanos, uso de redes sociais ou serviços externos, publicaçêo ou geraçêo de mídia.
+Evidências: AGENTS.md, context/overview.md e current-state.md; HTML integral das três aulas, caderno.html e hooks.html; capturas de 390 px em output/arckhe-curso-redes-sociais-ia/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. Nêo houve participantes humanos, uso de redes sociais ou serviços externos, publicaçêo ou geraçêo de mídia.
 
 ## Aula 4 — Teste uma diferença por vez
 

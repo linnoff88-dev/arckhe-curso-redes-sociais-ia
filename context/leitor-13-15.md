@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo TESTE-HUMANO.md v6. Personas: Bia, criadora de 33 anos; Nelson, artesêo de 58 anos. Ambos iniciantes em rotina editorial, com geraçêo de imagens e ediçêo de cortes simples como pré-requisitos. Leitura simulada no celular em pausa de 15 minutos; sem participantes humanos ou execuçêo de assistentes/redes sociais.
 
-Evidências: regras/contexto do projeto; HTML integral 13–15; caderno.html e hooks.html completos; capturas de 390 px em output/curso-redes-sociais-ia/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. O acervo contém 33 aberturas numeradas, verificadas em leitura e contagem local, agrupadas por funçêo e acompanhadas da entrega correspondente.
+Evidências: regras/contexto do projeto; HTML integral 13–15; caderno.html e hooks.html completos; capturas de 390 px em output/arckhe-curso-redes-sociais-ia/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. O acervo contém 33 aberturas numeradas, verificadas em leitura e contagem local, agrupadas por funçêo e acompanhadas da entrega correspondente.
 
 ## Aula 13 — Escreva uma abertura ligada à entrega
 
