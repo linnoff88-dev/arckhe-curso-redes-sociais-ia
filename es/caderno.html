@@ -1,10 +1,35 @@
-<!DOCTYPE html>
-
-<html lang="es"><head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Fichas para crear y observar · Redes Sociales v6.2</title><style>body{margin:0;background:#f5f1e9;color:#292b2a;font:17px/1.65 system-ui}main,header,footer{max-width:850px;margin:auto;padding:22px}h1,h2,h3{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(32px,6vw,52px)}a{color:#325550}section,article{border:1px solid #cdc9c0;background:#fffdf8;border-radius:12px;padding:22px;margin:18px 0}input,select,textarea,button{font:inherit;box-sizing:border-box;max-width:100%}input,textarea,select{width:100%;padding:10px;border:1px solid #797e77;border-radius:6px;background:#fff;color:#242824}label{display:block;margin:12px 0}button,.button{display:inline-block;padding:10px 16px;background:#325550;color:white;border:0;border-radius:6px;cursor:pointer;margin:6px 4px 6px 0}button:focus-visible,a:focus-visible{outline:3px solid #a75428;outline-offset:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#ede9e1;padding:14px;font:15px/1.6 system-ui}img{width:100%;height:auto;border-radius:8px}nav{display:flex;gap:18px;flex-wrap:wrap}.muted{color:#535952}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px;border-bottom:1px solid #ccc;overflow-wrap:anywhere}*{box-sizing:border-box}output{font-weight:700} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px} @media(max-width:500px){main,header,footer{padding:16px}section,article{padding:16px}}</style><link data-nome="Português" href="../caderno.html" hreflang="pt-BR" rel="alternate"/><link data-nome="English" href="../en/caderno.html" hreflang="en" rel="alternate"/><link data-nome="Español" href="caderno.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head><body><header><nav><a href="curso.html#trilha">Curso</a><a href="caderno.html">Fichas</a><a href="hooks.html">33 aperturas</a><a href="planner.html">Planificador</a></nav></header><main><p>ARCKHÉ AI · Redes Sociales v6.2</p><h1>Fichas para crear y observar</h1><p>Fichas originales del caso ficticio Reuso de Bolso. Cópialas en tus notas. Ningún dato de abajo proviene de una campaña real.</p>
-<section id="comparacao"><h2>Compara totales y tasas</h2><p><b>Ejemplo ficticio:</b> misma plataforma, mismo indicador y 48 horas desde cada publicación.</p><table><thead><tr><th>Versión</th><th>Visualizaciones</th><th>Compartidos</th><th>Tasa</th></tr></thead><tbody><tr><td>A</td><td>1.000</td><td>20</td><td>2%</td></tr><tr><td>B</td><td>500</td><td>15</td><td>3%</td></tr></tbody></table><p>Tasa = compartidos ÷ visualizaciones × 100. B tiene una tasa mayor; A tiene más acciones totales. Esto no aísla una causa ni predice ventas.</p><div class="grid"><label>Visualizaciones<input id="base" min="0" step="1" type="number" value="1000"/></label><label>Compartidos<input id="acoes" min="0" step="1" type="number" value="20"/></label></div><p>Razón calculada: <output aria-live="polite" id="taxa">2%</output></p><p class="muted">Recuentos enteros no negativos. Una base cero o ausente no produce una tasa. Esta razón no es el porcentaje de personas únicas y puede superar el 100% si hay acciones repetidas.</p></section>
-<section><h2>Investiga en cuatro capas</h2><pre>Fuente y autor:
+<!DOCTYPE html> <html lang="es"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport"><title>Fichas para crear y observar · Redes Sociales v6.2</title><style>body{margin:0;background:#f5f1e9;color:#292b2a;font:17px/1.65 system-ui}footer,header,main{max-width:850px;margin:auto;padding:22px}h1,h2,h3{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(32px,6vw,52px)}a{color:#325550}article,section{border:1px solid #cdc9c0;background:#fffdf8;border-radius:12px;padding:22px;margin:18px 0}button,input,select,textarea{font:inherit;box-sizing:border-box;max-width:100%}input,select,textarea{width:100%;padding:10px;border:1px solid #797e77;border-radius:6px;background:#fff;color:#242824}label{display:block;margin:12px 0}.button,button{display:inline-block;padding:10px 16px;background:#325550;color:#fff;border:0;border-radius:6px;cursor:pointer;margin:6px 4px 6px 0}a:focus-visible,button:focus-visible{outline:3px solid #a75428;outline-offset:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#ede9e1;padding:14px;font:15px/1.6 system-ui}img{width:100%;height:auto;border-radius:8px}nav{display:flex;gap:18px;flex-wrap:wrap}.muted{color:#535952}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:8px;border-bottom:1px solid #ccc;overflow-wrap:anywhere}*{box-sizing:border-box}output{font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}@media(max-width:500px){footer,header,main{padding:16px}article,section{padding:16px}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style><link data-nome="Português" href="../caderno.html" hreflang="pt-BR" rel="alternate"><link data-nome="English" href="../en/caderno.html" hreflang="en" rel="alternate"><link data-nome="Español" href="caderno.html" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> </head><body><header><nav><a href="curso.html#trilha">Curso</a><a href="caderno.html">Fichas</a><a href="hooks.html">33 aperturas</a><a href="planner.html">Planificador</a></nav></header><main><p>ARCKHÉ AI · Redes Sociales v6.2</p><h1>Fichas para crear y observar</h1><p>Fichas originales del caso ficticio Reuso de Bolso. Cópialas en tus notas. Ningún dato de abajo proviene de una campaña real.</p> <section id="comparacao"><h2>Compara totales y tasas</h2><p><b>Ejemplo ficticio:</b> misma plataforma, mismo indicador y 48 horas desde cada publicación.</p><table><thead><tr><th>Versión</th><th>Visualizaciones</th><th>Compartidos</th><th>Tasa</th></tr></thead><tbody><tr><td>A</td><td>1.000</td><td>20</td><td>2%</td></tr><tr><td>B</td><td>500</td><td>15</td><td>3%</td></tr></tbody></table><p>Tasa = compartidos ÷ visualizaciones × 100. B tiene una tasa mayor; A tiene más acciones totales. Esto no aísla una causa ni predice ventas.</p><div class="grid"><label>Visualizaciones<input id="base" min="0" step="1" type="number" value="1000"></label><label>Compartidos<input id="acoes" min="0" step="1" type="number" value="20"></label></div><p>Razón calculada: <output aria-live="polite" id="taxa">2%</output></p><p class="muted">Recuentos enteros no negativos. Una base cero o ausente no produce una tasa. Esta razón no es el porcentaje de personas únicas y puede superar el 100% si hay acciones repetidas.</p></section> <section><h2>Investiga en cuatro capas</h2><pre>Fuente y autor:
 Fecha de consulta y duración:
 Pregunta respondida:
 Imagen — observación y tiempo:
@@ -13,9 +38,7 @@ Sonido — observación y tiempo:
 Estructura — apertura, promesa, demostración e invitación:
 Qué observé:
 Mi hipótesis:
-Qué crearé por mi cuenta:</pre></section>
-<section><h2>Guion ilustrado · ejemplo original de 20 segundos</h2><p>La duración es una propuesta. Lee la voz en alto y ajusta el montaje. Las imágenes generadas no prueban una acción física.</p><ol><li><b>0–3s:</b> Lápices dispersos. Voz: Una idea para reunir tus lápices.</li><li><b>3–15s:</b> Frasco con lápices. Voz: Elige un recipiente firme y estable. Separa lo que usas y planea dónde ponerlo.</li><li><b>15–20s:</b> Organización ilustrada. Voz: Revisa el borde antes de usarlo. Guarda esta idea.</li></ol><p>Identificación: ejemplo ilustrado con IA. Si grabas una actividad real, describe solo lo que hiciste. La música es opcional.</p></section>
-<section><h2>Revisión antes de publicar</h2><pre>Archivo y versión:
+Qué crearé por mi cuenta:</pre></section> <section><h2>Guion ilustrado · ejemplo original de 20 segundos</h2><p>La duración es una propuesta. Lee la voz en alto y ajusta el montaje. Las imágenes generadas no prueban una acción física.</p><ol><li><b>0–3s:</b> Lápices dispersos. Voz: Una idea para reunir tus lápices.</li><li><b>3–15s:</b> Frasco con lápices. Voz: Elige un recipiente firme y estable. Separa lo que usas y planea dónde ponerlo.</li><li><b>15–20s:</b> Organización ilustrada. Voz: Revisa el borde antes de usarlo. Guarda esta idea.</li></ol><p>Identificación: ejemplo ilustrado con IA. Si grabas una actividad real, describe solo lo que hiciste. La música es opcional.</p></section> <section><h2>Revisión antes de publicar</h2><pre>Archivo y versión:
 [ ] Entendí el tema.
 [ ] Leí el texto sin pausas.
 [ ] Escuché la voz completa.
@@ -152,4 +175,45 @@ Límite: ausencia e hipótesis identificadas — &lt;tu decisión&gt;
 Próxima acción: un cambio y una nueva fecha de consulta — &lt;tu decisión&gt;
 Prueba o archivo:
 Próxima acción:
-Pendiente:</pre></section></main><footer><a href="https://linnoff88-dev.github.io/arckhe-ai/">Volver al portal ARCKHÉ AI</a></footer><script>function calc(){const b=document.querySelector('#base').value,a=document.querySelector('#acoes').value;let r="No disponible";if(b!==''&&a!==''&&Number.isInteger(+b)&&Number.isInteger(+a)&&+b>0&&+a>=0)r=(+a/+b*100).toLocaleString("es-419",{maximumFractionDigits:2})+'%';document.querySelector('#taxa').textContent=r;}document.querySelectorAll('input').forEach(x=>x.addEventListener('input',calc));calc();</script><nav aria-label="Idioma" class="langs" style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;padding:8px 0"><a href="../caderno.html">Português</a><a href="../en/caderno.html">English</a><a aria-current="page" href="caderno.html">Español</a></nav></body></html>
+Pendiente:</pre></section></main><footer><a href="https://linnoff88-dev.github.io/arckhe-ai/">Volver al portal Arckhé</a></footer><script>function calc(){const b=document.querySelector('#base').value,a=document.querySelector('#acoes').value;let r="No disponible";if(b!==''&&a!==''&&Number.isInteger(+b)&&Number.isInteger(+a)&&+b>0&&+a>=0)r=(+a/+b*100).toLocaleString("es-419",{maximumFractionDigits:2})+'%';document.querySelector('#taxa').textContent=r;}document.querySelectorAll('input').forEach(x=>x.addEventListener('input',calc));calc();</script><nav aria-label="Idioma" class="langs" style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;padding:8px 0"><a href="../caderno.html">Português</a><a href="../en/caderno.html">English</a><a aria-current="page" href="caderno.html">Español</a></nav><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
