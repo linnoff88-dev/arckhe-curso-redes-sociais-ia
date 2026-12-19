@@ -1,4 +1,4 @@
-[![arckhe-curso-redes-sociais-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/)
+[![arckhe-curso-redes-sociais-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/guia/)
 
 # Redes Sociais para Criadores IA v6.2
 
@@ -14,7 +14,7 @@ Reconstrução: python3 montar-apoio.py; python3 montar.py.
 
 ## English / Español
 
-[English](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/guia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
@@ -33,7 +33,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-redes-sociais-ia/guia/)
 <!-- /arckhe-backlink:v1 -->
